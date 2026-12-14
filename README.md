@@ -1,7 +1,6 @@
 <h1 align="center">Hi 👋, I'm Jun</h1>
 <h3 align="center">Software Engineer based in Tokyo</h3>
 
-- 👨‍💻 My website: [https://www.jun-ukemori.com](https://www.jun-ukemori.com)
 
 - 📝 I regularly write articles on [https://medium.com/@jukemori](https://medium.com/@jukemori)
 
